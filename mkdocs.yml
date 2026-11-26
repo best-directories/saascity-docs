@@ -1,0 +1,7 @@
+site_name: SaaSCity Developer Documentation
+site_description: Developer documentation for the SaaSCity CLI, Keyless MCP Server, NLWeb Search, and Maker API.
+repo_url: https://github.com/best-directories/saascity-docs
+nav:
+  - Overview: index.md
+  - Keyless MCP Server: mcp.md
+  - Command-Line Interface (CLI): cli.md
